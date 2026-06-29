@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — CertiDry Finance Dashboard</title>
+  <style>
+    body { font-family: -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+           max-width: 760px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.6; }
+    h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 2rem; }
+    code { background: #f4f4f4; padding: 1px 4px; border-radius: 3px; }
+    footer { margin-top: 3rem; color: #666; font-size: 0.85rem; border-top: 1px solid #eee; padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p class="meta">CertiDry Finance Dashboard &middot; Effective June 29, 2026</p>
+
+  <p>This Privacy Policy describes how the <strong>CertiDry Finance Dashboard</strong>
+  (the &ldquo;Application&rdquo;) handles data. The Application is an internal,
+  read-only tool operated by CertiDry for its own authorized personnel. It is not
+  offered to the public and is not listed on the QuickBooks App Store.</p>
+
+  <h2>1. Who this applies to</h2>
+  <p>The Application is used only by authorized CertiDry employees and contractors
+  to view the company&rsquo;s own financial information. It does not collect data
+  from members of the public or from any third party&rsquo;s customers.</p>
+
+  <h2>2. Data we access from QuickBooks Online</h2>
+  <p>With the explicit authorization of a CertiDry administrator, the Application
+  connects to CertiDry&rsquo;s own QuickBooks Online company using Intuit&rsquo;s
+  OAuth 2.0 flow. It requests the <strong>Accounting</strong> scope only and uses
+  it strictly to <strong>read</strong> financial records, including unpaid bills
+  (accounts payable), invoices (accounts receivable), bank account balances, and
+  profit-and-loss summaries. The Application never creates, edits, deletes, pays,
+  or otherwise writes any data back to QuickBooks. Every call to the QuickBooks
+  API is a read (<code>GET</code>) request.</p>
+
+  <h2>3. How data is used</h2>
+  <p>Financial data is used solely to display dashboards, aging reports, and
+  cash-flow projections to authorized CertiDry users on the company&rsquo;s
+  internal network. It is not used for advertising, profiling, or any purpose
+  unrelated to CertiDry&rsquo;s internal financial management.</p>
+
+  <h2>4. Storage and retention</h2>
+  <p>Financial data retrieved from QuickBooks is <strong>not</strong> stored in a
+  database. It is held in server memory and a short-lived cache only, and is
+  cleared when the server restarts. The only items persisted to disk are the
+  encrypted OAuth connection token, user login credentials (stored as bcrypt
+  hashes, never as plaintext passwords), and session records. These are stored
+  with restricted file permissions on a CertiDry-controlled machine.</p>
+
+  <h2>5. Sharing and disclosure</h2>
+  <p>We do <strong>not</strong> sell, rent, or share QuickBooks data with any
+  third party. The data is not copied to external storage services and is not
+  transmitted to any artificial-intelligence or large-language-model service.
+  Data leaves the Application only to the authorized CertiDry user viewing it in
+  their browser.</p>
+
+  <h2>6. Security</h2>
+  <p>The Application enforces user authentication on every page, rate-limits
+  login attempts, transmits OAuth callbacks over HTTPS, and encrypts the stored
+  QuickBooks token at rest using AES-256-GCM. OAuth tokens and secrets are never
+  written to logs.</p>
+
+  <h2>7. Disconnecting</h2>
+  <p>An authorized administrator can disconnect the QuickBooks connection at any
+  time from within the Application. Disconnecting revokes the token at Intuit and
+  deletes the stored connection record, after which the Application can no longer
+  access any QuickBooks data until it is reconnected.</p>
+
+  <h2>8. Data subject and access requests</h2>
+  <p>Because the Application processes only CertiDry&rsquo;s own business financial
+  records and does not hold personal data belonging to external individuals,
+  requests regarding the company&rsquo;s data should be directed to the contact
+  below.</p>
+
+  <h2>9. Changes to this policy</h2>
+  <p>We may update this Privacy Policy as the Application evolves. The effective
+  date at the top of this page reflects the most recent revision.</p>
+
+  <h2>10. Contact</h2>
+  <p>Questions about this Privacy Policy or the Application&rsquo;s data handling
+  may be directed to:<br>
+  CertiDry &middot; <a href="mailto:jackson@certidry.com">jackson@certidry.com</a></p>
+
+  <footer>
+    &copy; 2026 CertiDry. Internal application &mdash; not for public distribution.
+  </footer>
+</body>
+</html>
